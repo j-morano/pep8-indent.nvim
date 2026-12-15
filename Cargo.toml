@@ -1,0 +1,16 @@
+[package]
+name = "pep8-indent"
+version = "0.1.0"
+edition = "2021"
+description = "PEP8 compatible Python indentation for Neovim"
+license = "MIT"
+publish = false
+
+[lib]
+name = "pep8_indent"
+# The integration test needs "lib" for Cargo to build the library first.
+crate-type = ["cdylib", "lib"]
+
+[profile.release]
+lto = true
+codegen-units = 1
